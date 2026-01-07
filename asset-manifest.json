@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.6a7574ad.css",
+    "main.js": "/static/js/main.6ddd0912.js",
+    "static/media/sumup.gif": "/static/media/sumup.de75a8d63c65213ad066.gif",
+    "static/media/logo.jpg": "/static/media/logo.56721228b97d267d600c.jpg",
+    "static/media/fosdem_plan_solbosch.jpg": "/static/media/fosdem_plan_solbosch.32540b0e06a3d2be95cc.jpg",
+    "static/media/fosdem2025.png": "/static/media/fosdem2025.b504420d7c31d523447f.png",
+    "static/media/talkie.jpg": "/static/media/talkie.0041a5ac9f2dca8373aa.jpg",
+    "static/media/fosdem_ci_purple.png": "/static/media/fosdem_ci_purple.1e292c679c5b42eb12bb.png",
+    "index.html": "/index.html",
+    "main.6a7574ad.css.map": "/static/css/main.6a7574ad.css.map",
+    "main.6ddd0912.js.map": "/static/js/main.6ddd0912.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6a7574ad.css",
+    "static/js/main.6ddd0912.js"
+  ]
+}
